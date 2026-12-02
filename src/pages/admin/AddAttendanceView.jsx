@@ -10,7 +10,11 @@ import { matchesSearch } from "../../utils/search";
 import { sortByStudentName } from "../../utils/sort";
 import { fieldStyles } from "../../utils/styles";
 
-const CLASS_OPTIONS = ["Traditional Art Class", "Digital Art Class"];
+const CLASS_OPTIONS = [
+  "Traditional Art Class",
+  "Digital Art Class",
+  "Mix Art Class",
+];
 const TIME_OPTIONS = [
   { value: "10:00", label: "10:00 AM" },
   { value: "11:30", label: "11:30 AM" },
